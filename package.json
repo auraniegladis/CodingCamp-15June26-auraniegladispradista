@@ -1,0 +1,13 @@
+{
+  "name": "todo-life-dashboard",
+  "version": "1.0.0",
+  "description": "Vanilla JS single-page productivity dashboard",
+  "main": "app.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "devDependencies": {
+    "fast-check": "^3.22.0"
+  },
+  "private": true
+}

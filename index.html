@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Life Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="dashboard" class="dashboard-grid">
+
+    <!-- Widget 1 -->
+    <section id="Greeting_Widget" class="widget" aria-label="Time and greeting">
+      <p id="greeting-text" class="greeting-text"></p>
+      <p id="time-display"  class="time-display"></p>
+      <p id="date-display"  class="date-display"></p>
+    </section>
+
+    <!-- Widget 2 -->
+    <section id="Timer_Widget" class="widget" aria-label="Focus timer">
+      <h2 class="widget-heading">Focus Timer</h2>
+      <p id="timer-display" class="timer-display" aria-live="polite"></p>
+      <p id="timer-complete-msg" class="timer-complete-msg" hidden></p>
+      <div class="timer-controls">
+        <button id="timer-start" type="button">Start</button>
+        <button id="timer-stop"  type="button" disabled>Stop</button>
+        <button id="timer-reset" type="button">Reset</button>
+      </div>
+    </section>
+
+    <!-- Widget 3 -->
+    <section id="Todo_Widget" class="widget" aria-label="To-do list">
+      <h2 class="widget-heading">To-Do List</h2>
+      <form id="todo-form" novalidate>
+        <input id="todo-input" type="text" placeholder="Add a task…"
+               maxlength="510" autocomplete="off" aria-label="New task text">
+        <button type="submit">Add</button>
+      </form>
+      <p id="todo-error" class="inline-error" hidden></p>
+      <ul id="todo-list" class="task-list" aria-live="polite"></ul>
+    </section>
+
+    <!-- Widget 4 -->
+    <section id="Links_Widget" class="widget" aria-label="Quick links">
+      <h2 class="widget-heading">Quick Links</h2>
+      <form id="links-form" novalidate>
+        <input id="links-label-input" type="text" placeholder="Label"
+               maxlength="55" autocomplete="off" aria-label="Link label">
+        <input id="links-url-input"   type="url"  placeholder="https://example.com"
+               autocomplete="off" aria-label="Link URL">
+        <button id="links-submit" type="submit">Add Link</button>
+      </form>
+      <p id="links-error"   class="inline-error" hidden></p>
+      <p id="links-max-msg" class="inline-info"  hidden>Maximum 20 links reached.</p>
+      <div id="links-list"  class="links-list"   aria-live="polite"></div>
+      <p id="links-empty-msg" class="empty-state">No links yet. Add one above!</p>
+    </section>
+
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
